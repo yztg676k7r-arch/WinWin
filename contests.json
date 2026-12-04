@@ -1,7 +1,7 @@
 {
   "version": "8.10.16",
-  "updated": "2026-12-03",
-  "activeCountAtRelease": 100,
+  "updated": "2026-12-04",
+  "activeCountAtRelease": 98,
   "contests": [
     {
       "addedAt": "31.07.2026",
@@ -8198,7 +8198,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Kreuzfahrt",
       "chanceScore": 51,
       "country": "Deutschland",
@@ -8240,7 +8240,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Technik & Foto",
       "chanceScore": 57,
       "country": "Deutschland",
@@ -14202,30 +14202,30 @@
     }
   ],
   "dailyScout": {
-    "lastRun": "2026-12-03T04:15:21+01:00",
-    "checkedSources": 76,
-    "candidatePages": 840,
+    "lastRun": "2026-12-04T06:01:56+01:00",
+    "checkedSources": 58,
+    "candidatePages": 967,
     "published": 0,
-    "review": 714,
-    "rejected": 21,
-    "expiredArchived": 4
+    "review": 737,
+    "rejected": 46,
+    "expiredArchived": 2
   },
   "secondPass": {
-    "lastRun": "2026-12-03T04:21:28+01:00",
+    "lastRun": "2026-12-04T06:07:34+01:00",
     "checked": 450,
     "promoted": 0,
-    "keptForReview": 12076,
-    "rejected": 17,
+    "keptForReview": 12152,
+    "rejected": 24,
     "autoHiddenForReview": 0,
     "reviewReasonCounts": {
-      "germany-eligibility-not-confirmed": 343,
-      "free-entry-not-confirmed": 34,
-      "non-contest-page": 15,
-      "deadline-not-unambiguous": 8,
-      "contest-intent-not-specific": 5,
-      "terms-only-page": 4,
-      "prize-not-unambiguous": 2,
-      "contest-hub": 2
+      "germany-eligibility-not-confirmed": 358,
+      "contest-hub": 22,
+      "deadline-not-unambiguous": 20,
+      "free-entry-not-confirmed": 20,
+      "contest-intent-not-specific": 12,
+      "terms-only-page": 10,
+      "non-contest-page": 2,
+      "social-requirements-need-review": 1
     }
   },
   "bulkDiscovery": {
