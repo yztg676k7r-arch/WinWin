@@ -1,7 +1,7 @@
 {
   "version": "8.10.16",
-  "updated": "2026-12-06",
-  "activeCountAtRelease": 98,
+  "updated": "2026-12-07",
+  "activeCountAtRelease": 97,
   "contests": [
     {
       "addedAt": "31.07.2026",
@@ -8282,7 +8282,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Genuss & Regional",
       "chanceScore": 69,
       "country": "Deutschland",
@@ -14202,30 +14202,31 @@
     }
   ],
   "dailyScout": {
-    "lastRun": "2026-12-06T13:43:49+01:00",
-    "checkedSources": 77,
-    "candidatePages": 831,
+    "lastRun": "2026-12-07T15:19:58+01:00",
+    "checkedSources": 68,
+    "candidatePages": 1005,
     "published": 0,
-    "review": 587,
-    "rejected": 143,
-    "expiredArchived": 0
+    "review": 831,
+    "rejected": 58,
+    "expiredArchived": 1
   },
   "secondPass": {
-    "lastRun": "2026-12-06T13:51:14+01:00",
+    "lastRun": "2026-12-07T15:26:03+01:00",
     "checked": 450,
     "promoted": 0,
-    "keptForReview": 12463,
-    "rejected": 15,
+    "keptForReview": 12458,
+    "rejected": 9,
     "autoHiddenForReview": 0,
     "reviewReasonCounts": {
-      "germany-eligibility-not-confirmed": 378,
-      "free-entry-not-confirmed": 11,
-      "non-contest-page": 10,
-      "deadline-not-unambiguous": 7,
-      "contest-intent-not-specific": 7,
-      "contest-hub": 5,
-      "prize-not-unambiguous": 3,
-      "terms-only-page": 2
+      "germany-eligibility-not-confirmed": 305,
+      "free-entry-not-confirmed": 18,
+      "terms-only-page": 15,
+      "non-contest-page": 8,
+      "contest-intent-not-specific": 3,
+      "deadline-not-unambiguous": 2,
+      "social-requirements-need-review": 1,
+      "prize-not-unambiguous": 1,
+      "contest-hub": 1
     }
   },
   "bulkDiscovery": {
