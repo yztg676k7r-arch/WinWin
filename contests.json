@@ -1,7 +1,7 @@
 {
   "version": "8.10.16",
-  "updated": "2026-12-10",
-  "activeCountAtRelease": 95,
+  "updated": "2026-12-11",
+  "activeCountAtRelease": 94,
   "contests": [
     {
       "addedAt": "31.07.2026",
@@ -12000,7 +12000,7 @@
       "shortDescription": "2x2 Tickets für Drei Haselnüsse für Aschenbrödel – Das Musical, Stadt nach Wahl",
       "dataCompleteness": 90,
       "lastVerified": "01.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-direct-page+terms",
       "scoutAdded": false,
       "discoverySource": "GewinnHai (nur Discovery; Veranstalterseite/Teilnahmebedingungen direkt geprüft)"
@@ -14202,28 +14202,30 @@
     }
   ],
   "dailyScout": {
-    "lastRun": "2026-12-10T20:04:47+01:00",
-    "checkedSources": 51,
-    "candidatePages": 794,
+    "lastRun": "2026-12-11T21:18:18+01:00",
+    "checkedSources": 82,
+    "candidatePages": 809,
     "published": 0,
-    "review": 672,
-    "rejected": 47,
-    "expiredArchived": 0
+    "review": 641,
+    "rejected": 39,
+    "expiredArchived": 1
   },
   "secondPass": {
-    "lastRun": "2026-12-10T20:11:55+01:00",
+    "lastRun": "2026-12-11T21:24:20+01:00",
     "checked": 450,
     "promoted": 0,
-    "keptForReview": 12677,
-    "rejected": 1,
+    "keptForReview": 12700,
+    "rejected": 13,
     "autoHiddenForReview": 0,
     "reviewReasonCounts": {
-      "germany-eligibility-not-confirmed": 314,
-      "terms-only-page": 19,
-      "free-entry-not-confirmed": 16,
-      "deadline-not-unambiguous": 10,
-      "non-contest-page": 1,
-      "entry-route-not-unambiguous": 1
+      "germany-eligibility-not-confirmed": 304,
+      "free-entry-not-confirmed": 51,
+      "deadline-not-unambiguous": 22,
+      "contest-intent-not-specific": 12,
+      "non-contest-page": 8,
+      "contest-hub": 5,
+      "terms-only-page": 3,
+      "entry-route-not-unambiguous": 2
     }
   },
   "bulkDiscovery": {
