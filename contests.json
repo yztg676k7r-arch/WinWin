@@ -1,7 +1,7 @@
 {
   "version": "8.10.16",
-  "updated": "2026-12-27",
-  "activeCountAtRelease": 84,
+  "updated": "2026-12-28",
+  "activeCountAtRelease": 83,
   "contests": [
     {
       "addedAt": "31.07.2026",
@@ -9405,7 +9405,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Gutscheine & Einkaufen",
       "chanceScore": 76,
       "country": "Deutschland",
@@ -14202,29 +14202,31 @@
     }
   ],
   "dailyScout": {
-    "lastRun": "2026-12-27T11:58:01+01:00",
-    "checkedSources": 91,
-    "candidatePages": 1040,
+    "lastRun": "2026-12-28T13:29:15+01:00",
+    "checkedSources": 74,
+    "candidatePages": 1017,
     "published": 0,
-    "review": 753,
-    "rejected": 45,
-    "expiredArchived": 0
+    "review": 844,
+    "rejected": 51,
+    "expiredArchived": 1
   },
   "secondPass": {
-    "lastRun": "2026-12-27T12:05:35+01:00",
+    "lastRun": "2026-12-28T13:38:26+01:00",
     "checked": 450,
     "promoted": 0,
-    "keptForReview": 14019,
-    "rejected": 7,
+    "keptForReview": 14107,
+    "rejected": 14,
     "autoHiddenForReview": 0,
     "reviewReasonCounts": {
-      "germany-eligibility-not-confirmed": 371,
-      "free-entry-not-confirmed": 18,
-      "deadline-not-unambiguous": 7,
-      "non-contest-page": 7,
-      "terms-only-page": 3,
-      "social-requirements-need-review": 2,
-      "contest-intent-not-specific": 2
+      "germany-eligibility-not-confirmed": 336,
+      "free-entry-not-confirmed": 29,
+      "terms-only-page": 14,
+      "non-contest-page": 13,
+      "contest-intent-not-specific": 7,
+      "entry-route-not-unambiguous": 3,
+      "deadline-not-unambiguous": 2,
+      "social-requirements-need-review": 1,
+      "contest-hub": 1
     }
   },
   "bulkDiscovery": {
