@@ -1,6 +1,6 @@
 {
   "version": "8.10.16",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "activeCountAtRelease": 83,
   "contests": [
     {
@@ -14202,29 +14202,30 @@
     }
   ],
   "dailyScout": {
-    "lastRun": "2026-12-29T12:49:09+01:00",
-    "checkedSources": 52,
-    "candidatePages": 587,
+    "lastRun": "2026-12-30T12:25:55+01:00",
+    "checkedSources": 64,
+    "candidatePages": 851,
     "published": 0,
-    "review": 448,
-    "rejected": 57,
+    "review": 623,
+    "rejected": 32,
     "expiredArchived": 0
   },
   "secondPass": {
-    "lastRun": "2026-12-29T12:56:09+01:00",
+    "lastRun": "2026-12-30T12:32:29+01:00",
     "checked": 450,
     "promoted": 0,
-    "keptForReview": 14119,
-    "rejected": 4,
+    "keptForReview": 14106,
+    "rejected": 11,
     "autoHiddenForReview": 0,
     "reviewReasonCounts": {
-      "germany-eligibility-not-confirmed": 369,
-      "free-entry-not-confirmed": 29,
-      "deadline-not-unambiguous": 23,
-      "contest-intent-not-specific": 3,
-      "terms-only-page": 2,
-      "non-contest-page": 2,
-      "contest-hub": 2,
+      "germany-eligibility-not-confirmed": 341,
+      "free-entry-not-confirmed": 53,
+      "terms-only-page": 17,
+      "contest-intent-not-specific": 14,
+      "contest-hub": 6,
+      "non-contest-page": 5,
+      "entry-route-not-unambiguous": 4,
+      "deadline-not-unambiguous": 1,
       "prize-not-unambiguous": 1
     }
   },
