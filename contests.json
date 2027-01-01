@@ -1,7 +1,7 @@
 {
   "version": "8.10.16",
-  "updated": "2026-12-31",
-  "activeCountAtRelease": 83,
+  "updated": "2027-01-01",
+  "activeCountAtRelease": 20,
   "contests": [
     {
       "addedAt": "31.07.2026",
@@ -132,7 +132,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen",
       "chanceScore": 58,
       "country": "Deutschland",
@@ -175,7 +175,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Gesundheit & Freizeit",
       "chanceScore": 78,
       "country": "Deutschland",
@@ -218,7 +218,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Familie",
       "chanceScore": 78,
       "country": "Deutschland",
@@ -261,7 +261,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Genuss",
       "chanceScore": 58,
       "country": "Deutschland",
@@ -476,7 +476,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Sport",
       "chanceScore": 58,
       "country": "Deutschland",
@@ -648,7 +648,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Sport & Freizeit",
       "chanceScore": 58,
       "country": "Deutschland",
@@ -691,7 +691,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Outdoor",
       "chanceScore": 58,
       "country": "Deutschland",
@@ -734,7 +734,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Familie & Reisen",
       "chanceScore": 58,
       "country": "Deutschland",
@@ -820,7 +820,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Outdoor",
       "chanceScore": 54,
       "country": "Deutschland",
@@ -906,7 +906,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Genuss",
       "chanceScore": 58,
       "country": "Deutschland",
@@ -1035,7 +1035,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Lifestyle",
       "chanceScore": 58,
       "country": "Deutschland",
@@ -1250,7 +1250,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Technik & Mobilität",
       "chanceScore": 54,
       "country": "Deutschland",
@@ -1379,7 +1379,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen",
       "chanceScore": 55,
       "country": "Deutschland",
@@ -1422,7 +1422,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Familie",
       "chanceScore": 76,
       "country": "Deutschland",
@@ -1465,7 +1465,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Wellness & Reisen",
       "chanceScore": 55,
       "country": "Deutschland",
@@ -1680,7 +1680,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Freizeit & Genuss",
       "chanceScore": 76,
       "country": "Deutschland",
@@ -1723,7 +1723,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Mobilität",
       "chanceScore": 55,
       "country": "Deutschland",
@@ -1766,7 +1766,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen",
       "chanceScore": 55,
       "country": "Deutschland",
@@ -1809,7 +1809,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Wellness & Reisen",
       "chanceScore": 76,
       "country": "Deutschland",
@@ -1852,7 +1852,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen",
       "chanceScore": 76,
       "country": "Deutschland",
@@ -1938,7 +1938,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Lifestyle",
       "chanceScore": 55,
       "country": "Deutschland",
@@ -2540,7 +2540,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Haus & Garten",
       "chanceScore": 52,
       "country": "Deutschland",
@@ -2583,7 +2583,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen",
       "chanceScore": 50,
       "country": "Deutschland",
@@ -2626,7 +2626,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Freizeit & Kultur",
       "chanceScore": 52,
       "country": "Deutschland",
@@ -2669,7 +2669,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Freizeit & Kultur",
       "chanceScore": 68,
       "country": "Deutschland",
@@ -2712,7 +2712,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Technik",
       "chanceScore": 73,
       "country": "Deutschland",
@@ -2755,7 +2755,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Beauty & Pflege",
       "chanceScore": 76,
       "country": "Deutschland",
@@ -3013,7 +3013,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Sonstiges",
       "chanceScore": 70,
       "country": "Deutschland",
@@ -3056,7 +3056,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Wellness",
       "chanceScore": 82,
       "country": "Deutschland",
@@ -3099,7 +3099,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Geld & Gutscheine",
       "chanceScore": 65,
       "country": "Deutschland",
@@ -3142,7 +3142,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen",
       "chanceScore": 70,
       "country": "Deutschland",
@@ -3271,7 +3271,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen",
       "chanceScore": 56,
       "country": "Deutschland",
@@ -3314,7 +3314,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen",
       "chanceScore": 55,
       "country": "Deutschland",
@@ -3443,7 +3443,7 @@
     },
     {
       "addedAt": "10.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Fahrrad & Sport",
       "chanceScore": 55,
       "country": "Deutschland",
@@ -3787,7 +3787,7 @@
     },
     {
       "addedAt": "11.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Bücher",
       "chanceScore": 66,
       "country": "Deutschland",
@@ -3873,7 +3873,7 @@
     },
     {
       "addedAt": "11.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Geld & Gutscheine",
       "chanceScore": 58,
       "country": "Deutschland",
@@ -4045,7 +4045,7 @@
     },
     {
       "addedAt": "11.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Freizeit & Kultur",
       "chanceScore": 80,
       "country": "Deutschland",
@@ -4088,7 +4088,7 @@
     },
     {
       "addedAt": "11.08.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Auto & Mobilität",
       "chanceScore": 72,
       "country": "Deutschland",
@@ -4880,7 +4880,7 @@
     },
     {
       "addedAt": "08.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Essen & Trinken",
       "chanceScore": 82,
       "country": "Deutschland",
@@ -5958,7 +5958,7 @@
     },
     {
       "addedAt": "25.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Wohnen & Haus",
       "chanceScore": 62,
       "country": "Deutschland, Österreich & Schweiz",
@@ -7568,7 +7568,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Genuss",
       "chanceScore": 72,
       "country": "Deutschland",
@@ -7820,7 +7820,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Pflege & Gesundheit",
       "chanceScore": 63,
       "country": "Deutschland",
@@ -7904,7 +7904,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Technik & Studium",
       "chanceScore": 54,
       "country": "Deutschland/Österreich/Schweiz",
@@ -8492,7 +8492,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Gutscheine",
       "chanceScore": 54,
       "country": "Deutschland",
@@ -8534,7 +8534,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Technik",
       "chanceScore": 59,
       "country": "Deutschland",
@@ -8576,7 +8576,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Motorrad & Gutschein",
       "chanceScore": 62,
       "country": "Deutschland",
@@ -9069,7 +9069,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Schreiben & Büro",
       "chanceScore": 70,
       "country": "Deutschland/Österreich",
@@ -9111,7 +9111,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Gutscheine & Lebensmittel",
       "chanceScore": 67,
       "country": "Deutschland",
@@ -9153,7 +9153,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Gutscheine",
       "chanceScore": 64,
       "country": "Deutschland",
@@ -9489,7 +9489,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Kreuzfahrt",
       "chanceScore": 53,
       "country": "Deutschland",
@@ -9741,7 +9741,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Ferienhaus",
       "chanceScore": 62,
       "country": "Deutschland/Dänemark",
@@ -9867,7 +9867,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Reisen & Kreuzfahrt",
       "chanceScore": 52,
       "country": "Deutschland",
@@ -9909,7 +9909,7 @@
     },
     {
       "addedAt": "28.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Küche & Haushalt",
       "chanceScore": 67,
       "country": "Deutschland",
@@ -10968,7 +10968,7 @@
     },
     {
       "addedAt": "29.09.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "category": "Bücher & Genuss",
       "chanceScore": 65,
       "country": "Deutschland",
@@ -12088,7 +12088,7 @@
       "shortDescription": "200 x 5 € ALDI Nord Einkaufsgutschein",
       "dataCompleteness": 94,
       "lastVerified": "01.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-direct-page+terms",
       "scoutAdded": false,
       "discoverySource": "GewinnHai (nur Discovery; Veranstalterseite/Teilnahmebedingungen direkt geprüft)"
@@ -12132,7 +12132,7 @@
       "shortDescription": "5x 540 Euro jaehrliche Praemie bis Renteneintritt",
       "dataCompleteness": 94,
       "lastVerified": "01.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-direct-page+terms",
       "scoutAdded": false,
       "discoverySource": "GewinnHai (nur Discovery; Veranstalterseite/Teilnahmebedingungen direkt geprüft)"
@@ -12176,7 +12176,7 @@
       "shortDescription": "7 Nächte Hausbooturlaub an Bord einer Liberty in Frankreich, Niederlande, Deutschland oder England · Ausstattung mit drei Sitzbereichen, komfortabler Liegeflächen, lichtdurchflutete Kabinen, Küche mit Geschirrspüler und ",
       "dataCompleteness": 90,
       "lastVerified": "01.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-direct-page+terms",
       "scoutAdded": false,
       "discoverySource": "GewinnHai (nur Discovery; Veranstalterseite/Teilnahmebedingungen direkt geprüft)"
@@ -12220,7 +12220,7 @@
       "shortDescription": "Alpaka-Wanderung 'Zeit zu zweit' fuer 2 Personen",
       "dataCompleteness": 90,
       "lastVerified": "01.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-direct-page+terms",
       "scoutAdded": false,
       "discoverySource": "GewinnHai (nur Discovery; Veranstalterseite/Teilnahmebedingungen direkt geprüft)"
@@ -12264,7 +12264,7 @@
       "shortDescription": "3x VIP Kohlfahrt-Partywochenende im Wangerland Resort für je 2 Personen (2 Übernachtungen) im Wert von je 750 Euro, 30x Abendticket mit Meet & Greet, 150x Berentzen Gürtel, 150x Berentzen Hosenträger",
       "dataCompleteness": 94,
       "lastVerified": "01.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-direct-page+terms",
       "scoutAdded": false,
       "discoverySource": "GewinnHai (nur Discovery; Veranstalterseite/Teilnahmebedingungen direkt geprüft)"
@@ -12308,7 +12308,7 @@
       "shortDescription": "Kaffeegutschein im Wert von 250 €",
       "dataCompleteness": 90,
       "lastVerified": "01.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-direct-page+terms",
       "scoutAdded": false,
       "discoverySource": "GewinnHai (nur Discovery; Veranstalterseite/Teilnahmebedingungen direkt geprüft)"
@@ -12352,7 +12352,7 @@
       "shortDescription": "Mini-Handkreissäge im grün-schwarzen Design mit roten Bedienhebeln",
       "dataCompleteness": 90,
       "lastVerified": "01.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-direct-page+terms",
       "scoutAdded": false,
       "discoverySource": "GewinnHai (nur Discovery; Veranstalterseite/Teilnahmebedingungen direkt geprüft)"
@@ -12396,7 +12396,7 @@
       "shortDescription": "100x RideLink WingMan 4G · 50x RideLink WingMan Pro Evo · 50x RideLink TireGuard · 5x Interphone SYNC 70 Cardisplay · 25x Held Premium-Gear · 1x Held eVest Pro Airbag-System · 2 weitere Gewinne anzeigen · 260x Motul Raci",
       "dataCompleteness": 94,
       "lastVerified": "01.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-direct-page+terms",
       "scoutAdded": false,
       "discoverySource": "GewinnHai (nur Discovery; Veranstalterseite/Teilnahmebedingungen direkt geprüft)"
@@ -13178,7 +13178,7 @@
       "shortDescription": "Tamdhu Whisky Gewinnspiel von whic",
       "dataCompleteness": 88,
       "lastVerified": "16.10.2026",
-      "catalogStatus": "active",
+      "catalogStatus": "expired",
       "scoutStatus": "verified-second-pass",
       "scoutAdded": true,
       "puzzleType": null,
@@ -14202,31 +14202,30 @@
     }
   ],
   "dailyScout": {
-    "lastRun": "2026-12-31T12:46:00+01:00",
-    "checkedSources": 99,
-    "candidatePages": 1269,
+    "lastRun": "2027-01-01T13:00:27+01:00",
+    "checkedSources": 61,
+    "candidatePages": 681,
     "published": 0,
-    "review": 978,
-    "rejected": 61,
-    "expiredArchived": 0
+    "review": 555,
+    "rejected": 30,
+    "expiredArchived": 63
   },
   "secondPass": {
-    "lastRun": "2026-12-31T12:53:27+01:00",
-    "checked": 450,
+    "lastRun": "2027-01-01T13:10:28+01:00",
+    "checked": 447,
     "promoted": 0,
-    "keptForReview": 14262,
+    "keptForReview": 14240,
     "rejected": 7,
     "autoHiddenForReview": 0,
     "reviewReasonCounts": {
-      "germany-eligibility-not-confirmed": 360,
-      "terms-only-page": 11,
-      "free-entry-not-confirmed": 8,
-      "non-contest-page": 7,
-      "deadline-not-unambiguous": 5,
-      "entry-route-not-unambiguous": 4,
-      "contest-intent-not-specific": 2,
-      "prize-not-unambiguous": 1,
-      "puzzle-not-proven-free-online": 1
+      "germany-eligibility-not-confirmed": 328,
+      "free-entry-not-confirmed": 49,
+      "contest-intent-not-specific": 9,
+      "deadline-not-unambiguous": 8,
+      "terms-only-page": 5,
+      "non-contest-page": 4,
+      "contest-hub": 3,
+      "prize-not-unambiguous": 1
     }
   },
   "bulkDiscovery": {
